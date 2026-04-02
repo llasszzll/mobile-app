@@ -1,6 +1,6 @@
 import { tabs } from "@/contants/data";
 import { colors, components } from "@/contants/theme";
-import clsx from "clsx";
+import { clsx } from "clsx";
 import { Image } from "expo-image";
 import { Tabs } from "expo-router";
 import { View } from "react-native";
